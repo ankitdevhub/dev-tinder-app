@@ -47,3 +47,5 @@ Use ~ to allow only safe, non-breaking patch updates.
 package.json defines which dependencies are needed.
 
 package-lock.json locks the exact versions used, ensuring consistency across environments.
+
+
